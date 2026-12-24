@@ -45,3 +45,9 @@ The protected source code and private implementation are not published on this w
 - 2024: أثر المخاطر المالية على أداء المحافظ الاستثمارية
 
 For the continuously updated publication list, use the Academia profile.
+
+## Hueasy
+Word document paraphrasing and paragraph comparison in Arabic, English and Turkish.
+- [برنامج إعادة الصياغة](https://ahmedzayed12.github.io/hueasy-guide/)
+- [Word paraphrasing tool](https://ahmedzayed12.github.io/hueasy-guide/en.html)
+- [Metin yeniden yazma](https://ahmedzayed12.github.io/hueasy-guide/tr.html)
