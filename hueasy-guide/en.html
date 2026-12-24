@@ -21,7 +21,7 @@
 
 <script type="application/ld+json">{
   "name": "Hueasy",
-  "description": "Use Hueasy to rewrite paragraphs in Arabic, English or Turkish. Compare the changes with your original and download an editable Word document.",
+  "description": "Hueasy is a paraphrasing tool for Word documents in Arabic, English and Turkish. It shows the original and revised paragraphs side by side so you can review changes before downloading an editable copy.",
   "url": "https://ahmedzayed12.github.io/hueasy-guide/",
   "applicationCategory": "EducationalApplication",
   "operatingSystem": "Web",
@@ -37,7 +37,21 @@
   ],
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "@id": "https://ahmedzayed12.github.io/hueasy-guide/#software"
+  "@id": "https://ahmedzayed12.github.io/hueasy-guide/#software",
+  "image": "https://ahmedzayed12.github.io/hueasy-guide/hero.webp",
+  "sameAs": "https://word-proceappr-licensed-1.streamlit.app/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ahmedzayed12.github.io/hueasy-guide/en.html",
+    "inLanguage": "en"
+  },
+  "subjectOf": {
+    "@id": "https://ahmedzayed12.github.io/hueasy-guide/arabic-example/"
+  },
+  "potentialAction": {
+    "@type": "UseAction",
+    "target": "https://word-proceappr-licensed-1.streamlit.app/"
+  }
 }</script>
 <link rel="icon" href="mark.png">
 <link rel="stylesheet" href="style.css">
@@ -51,10 +65,12 @@
 </header>
 <main id="main">
 <section class="hero shell" aria-labelledby="title">
-<div><span class="eyebrow">Official Hueasy website</span><h1 id="title">Hueasy<br><em>Word paraphrasing tool</em></h1><p>Use Hueasy to rewrite paragraphs in Arabic, English or Turkish. Compare the changes with your original and download an editable Word document.</p>
+<div><span class="eyebrow">What is Hueasy?</span><h1 id="title">Hueasy<br><em>Word paraphrasing tool</em></h1><p>Hueasy is a paraphrasing tool for Word documents in Arabic, English and Turkish. It shows the original and revised paragraphs side by side so you can review changes before downloading an editable copy.</p>
 <div class="hero-actions"><a class="button primary" href="https://word-proceappr-licensed-1.streamlit.app/">Open Hueasy</a><a class="button outline" href="#guide">See how it works</a></div></div>
 <figure class="hero-preview"><a class="image-link" href="hero.webp"><img class="hero-art" src="hero.webp" alt="Illustration of the upload area and processing button in Hueasy’s Arabic workspace" width="1200" height="640" fetchpriority="high"><span class="image-action">Enlarge preview</span></a><figcaption>Illustration based on the Hueasy Arabic workspace</figcaption></figure>
 </section>
+<section class="shell hueasy-access" id="access"><div><h2>Where can I access Hueasy?</h2><p><a href="https://word-proceappr-licensed-1.streamlit.app/">Open the Hueasy app</a> and enter your access code. English and Turkish share a workspace. Arabic requires Arabic access on your subscription.</p></div>
+<div><h2>Does Hueasy rewrite every paragraph?</h2><p>It rewrites eligible paragraphs according to your settings. Text in table cells stays outside the rewrite. A paragraph may keep its original wording if the revision fails review.</p><a href="arabic-example/" hreflang="ar">Read a complete Arabic before-and-after example</a></div></section>
 <div class="strip"><div class="shell"><span>From upload to download</span><span>Word · DOCX</span><span>Arabic · English · Turkish</span><span>LaTeX</span></div></div>
 <section id="guide" class="section shell">
 <div class="section-head"><span class="eyebrow">Illustrated guide</span><h2>Upload, rewrite and download</h2><p><a class="app-link" href="https://word-proceappr-licensed-1.streamlit.app/">Open Hueasy</a>, enter your access code and choose the workspace for your document’s language.</p></div>

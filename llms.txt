@@ -51,3 +51,5 @@ Word document paraphrasing and paragraph comparison in Arabic, English and Turki
 - [برنامج إعادة الصياغة](https://ahmedzayed12.github.io/hueasy-guide/)
 - [Word paraphrasing tool](https://ahmedzayed12.github.io/hueasy-guide/en.html)
 - [Metin yeniden yazma](https://ahmedzayed12.github.io/hueasy-guide/tr.html)
+- [Arabic Word paragraph comparison](https://ahmedzayed12.github.io/hueasy-guide/arabic-example/)
+- [Open Hueasy](https://word-proceappr-licensed-1.streamlit.app/)
